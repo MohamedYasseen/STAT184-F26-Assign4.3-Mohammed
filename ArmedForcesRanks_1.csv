@@ -1,0 +1,241 @@
+Pay.Grade,Branch,Sex,Frequency,Rank
+E1,Army,Male,7429,Private
+E1,Army,Female,1326,Private
+E1,Navy,Male,8903,Seaman Recruit
+E1,Navy,Female,3434,Seaman Recruit
+E1,Marine Corps,Male,7849,Private
+E1,Marine Corps,Female,655,Private
+E1,Air Force,Male,8537,Airman Basic
+E1,Air Force,Female,1933,Airman Basic
+E1,Space Force,Male,179,Specialist 1
+E1,Space Force,Female,38,Specialist 1
+E2,Army,Male,22338,Private
+E2,Army,Female,4336,Private
+E2,Navy,Male,17504,Seaman Apprentice
+E2,Navy,Female,5833,Seaman Apprentice
+E2,Marine Corps,Male,15034,Private First Class
+E2,Marine Corps,Female,1684,Private First Class
+E2,Air Force,Male,7343,Airman
+E2,Air Force,Female,2019,Airman
+E2,Space Force,Male,186,Specalist 2
+E2,Space Force,Female,41,Specalist 2
+E3,Army,Male,43775,Private First Class
+E3,Army,Female,10229,Private First Class
+E3,Navy,Male,25436,Seaman
+E3,Navy,Female,9103,Seaman
+E3,Marine Corps,Male,35239,Lance Corporal
+E3,Marine Corps,Female,4174,Lance Corporal
+E3,Air Force,Male,37324,Airman First Class
+E3,Air Force,Female,10369,Airman First Class
+E3,Space Force,Male,1015,Specialist 3
+E3,Space Force,Female,194,Specialist 3
+E4,Army,Male,79234,Corporal OR Specialist
+E4,Army,Female,15143,Corporal OR Specialist
+E4,Navy,Male,33859,Petty Officer Third Class
+E4,Navy,Female,9959,Petty Officer Third Class
+E4,Marine Corps,Male,28519,Corporal
+E4,Marine Corps,Female,2961,Corporal
+E4,Air Force,Male,53185,Senior Airman
+E4,Air Force,Female,15055,Senior Airman
+E4,Space Force,Male,541,Specialist 4
+E4,Space Force,Female,179,Specialist 4
+E5,Army,Male,54803,Sergeant
+E5,Army,Female,10954,Sergeant
+E5,Navy,Male,58142,Petty Officer Second Class
+E5,Navy,Female,16169,Petty Officer Second Class
+E5,Marine Corps,Male,22262,Sergeant
+E5,Marine Corps,Female,2670,Sergeant
+E5,Air Force,Male,40614,Staff Sergeant
+E5,Air Force,Female,10762,Staff Sergeant
+E5,Space Force,Male,859,Sergeant
+E5,Space Force,Female,173,Sergeant
+E6,Army,Male,49502,Staff Sergeant
+E6,Army,Female,7363,Staff Sergeant
+E6,Navy,Male,45833,Petty Officer First Class
+E6,Navy,Female,9950,Petty Officer First Class
+E6,Marine Corps,Male,12225,Staff Sergeant
+E6,Marine Corps,Female,1529,Staff Sergeant
+E6,Air Force,Male,31400,Technical Sergeant
+E6,Air Force,Female,6679,Technical Sergeant
+E6,Space Force,Male,853,Technical Sergeant
+E6,Space Force,Female,147,Technical Sergeant
+E7,Army,Male,30264,Sergeant First Class
+E7,Army,Female,4410,Sergeant First Class
+E7,Navy,Male,19046,Chief Petty Officer
+E7,Navy,Female,3434,Chief Petty Officer
+E7,Marine Corps,Male,7720,Gunnery Sergeant
+E7,Marine Corps,Female,747,Gunnery Sergeant
+E7,Air Force,Male,18309,Master Sergeant OR First Sergeant
+E7,Air Force,Female,4807,Master Sergeant OR First Sergeant
+E7,Space Force,Male,535,Master Sergeant
+E7,Space Force,Female,114,Master Sergeant
+E8,Army,Male,9482,First Sergeant OR Master Sergeant
+E8,Army,Female,1472,First Sergeant OR Master Sergeant
+E8,Navy,Male,6007,Senior Chief Petty Officer
+E8,Navy,Female,850,Senior Chief Petty Officer
+E8,Marine Corps,Male,3495,First Sergeant OR Master Sergeant
+E8,Marine Corps,Female,293,First Sergeant OR Master Sergeant
+E8,Air Force,Male,3876,Senior Master Sergeant OR First Sergeant
+E8,Air Force,Female,1221,Senior Master Sergeant OR First Sergeant
+E8,Space Force,Male,112,Senior Master Sergeant
+E8,Space Force,Female,25,Senior Master Sergeant
+E9,Army,Male,2865,Sergeant Major OR Command Sergeant Major
+E9,Army,Female,394,Sergeant Major OR Command Sergeant Major
+E9,Navy,Male,2574,Master Chief Petty Officer OR Fleet/Command Master Chief Petty Officer
+E9,Navy,Female,368,Master Chief Petty Officer OR Fleet/Command Master Chief Petty Officer
+E9,Marine Corps,Male,1515,Sergent Major OR Master Gunnery Sergeant
+E9,Marine Corps,Female,82,Sergent Major OR Master Gunnery Sergeant
+E9,Air Force,Male,1903,Chief Master Sergeant OR First Sergeant
+E9,Air Force,Female,523,Chief Master Sergeant OR First Sergeant
+E9,Space Force,Male,47,Chief Master Sergeant
+E9,Space Force,Female,16,Chief Master Sergeant
+W1,Army,Male,3727,Warrant Officer
+W1,Army,Female,460,Warrant Officer
+W1,Navy,Male,44,Warrant Officer
+W1,Navy,Female,4,Warrant Officer
+W1,Marine Corps,Male,494,Warrant Officer
+W1,Marine Corps,Female,44,Warrant Officer
+W1,Air Force,Male,27,Warrent Officer
+W1,Air Force,Female,1,Warrent Officer
+W1,Space Force,Male,NA,NA
+W1,Space Force,Female,NA,NA
+W2,Army,Male,6024,Chief Warrant Officer
+W2,Army,Female,692,Chief Warrant Officer
+W2,Navy,Male,641,Chief Warrant Officer
+W2,Navy,Female,91,Chief Warrant Officer
+W2,Marine Corps,Male,725,Chief Warrant Officer
+W2,Marine Corps,Female,53,Chief Warrant Officer
+W2,Air Force,Male,33,Chief Warrent Officer
+W2,Air Force,Female,1,Chief Warrent Officer
+W2,Space Force,Male,NA,NA
+W2,Space Force,Female,NA,NA
+W3,Army,Male,2794,Chief Warrant Officer
+W3,Army,Female,346,Chief Warrant Officer
+W3,Navy,Male,744,Chief Warrant Officer
+W3,Navy,Female,115,Chief Warrant Officer
+W3,Marine Corps,Male,518,Chief Warrant Officer
+W3,Marine Corps,Female,32,Chief Warrant Officer
+W3,Air Force,Male,0,Chief Warrent Officer
+W3,Air Force,Female,0,Chief Warrent Officer
+W3,Space Force,Male,NA,NA
+W3,Space Force,Female,NA,NA
+W4,Army,Male,1378,Chief Warrant Officer
+W4,Army,Female,137,Chief Warrant Officer
+W4,Navy,Male,432,Chief Warrant Officer
+W4,Navy,Female,41,Chief Warrant Officer
+W4,Marine Corps,Male,265,Chief Warrant Officer
+W4,Marine Corps,Female,12,Chief Warrant Officer
+W4,Air Force,Male,0,Chief Warrent Officer
+W4,Air Force,Female,0,Chief Warrent Officer
+W4,Space Force,Male,NA,NA
+W4,Space Force,Female,NA,NA
+W5,Army,Male,494,Chief Warrant Officer
+W5,Army,Female,43,Chief Warrant Officer
+W5,Navy,Male,69,Chief Warrant Officer
+W5,Navy,Female,6,Chief Warrant Officer
+W5,Marine Corps,Male,104,Chief Warrant Officer
+W5,Marine Corps,Female,3,Chief Warrant Officer
+W5,Air Force,Male,0,Chief Warrent Officer
+W5,Air Force,Female,0,Chief Warrent Officer
+W5,Space Force,Male,NA,NA
+W5,Space Force,Female,NA,NA
+O1,Army,Male,7122,Second Lieutenant
+O1,Army,Female,2400,Second Lieutenant
+O1,Navy,Male,5497,Ensign
+O1,Navy,Female,1766,Ensign
+O1,Marine Corps,Male,2412,Second Lieutenant
+O1,Marine Corps,Female,366,Second Lieutenant
+O1,Air Force,Male,5048,Second Lieutenant
+O1,Air Force,Female,1985,Second Lieutenant
+O1,Space Force,Male,412,Second Lieutenant
+O1,Space Force,Female,152,Second Lieutenant
+O2,Army,Male,9550,First Lieutenant
+O2,Army,Female,3006,First Lieutenant
+O2,Navy,Male,5544,Lieutenant Junior Grade
+O2,Navy,Female,1716,Lieutenant Junior Grade
+O2,Marine Corps,Male,3162,First Lieutenant
+O2,Marine Corps,Female,525,First Lieutenant
+O2,Air Force,Male,5045,First Lieutenant
+O2,Air Force,Female,2037,First Lieutenant
+O2,Space Force,Male,437,First Lieutenant
+O2,Space Force,Female,155,First Lieutenant
+O3,Army,Male,20986,Captain
+O3,Army,Female,6053,Captain
+O3,Navy,Male,14480,Lieutenant
+O3,Navy,Female,4830,Lieutenant
+O3,Marine Corps,Male,5385,Captain
+O3,Marine Corps,Female,707,Captain
+O3,Air Force,Male,15715,Captain
+O3,Air Force,Female,5485,Captain
+O3,Space Force,Male,997,Captain
+O3,Space Force,Female,280,Captain
+O4,Army,Male,12350,Major
+O4,Army,Female,3044,Major
+O4,Navy,Male,7983,Lieutenant Commander
+O4,Navy,Female,2306,Lieutenant Commander
+O4,Marine Corps,Male,3637,Major
+O4,Marine Corps,Female,338,Major
+O4,Air Force,Male,9682,Major
+O4,Air Force,Female,3440,Major
+O4,Space Force,Male,941,Major
+O4,Space Force,Female,209,Major
+O5,Army,Male,6939,Lieutenant Colonel
+O5,Army,Female,1531,Lieutenant Colonel
+O5,Navy,Male,5525,Commandar
+O5,Navy,Female,1151,Commandar
+O5,Marine Corps,Male,1830,Lieutenant Colonel
+O5,Marine Corps,Female,137,Lieutenant Colonel
+O5,Air Force,Male,7373,Lieutenant Colonel
+O5,Air Force,Female,1890,Lieutenant Colonel
+O5,Space Force,Male,657,Lieutenant Colonel
+O5,Space Force,Female,124,Lieutenant Colonel
+O6,Army,Male,3161,Colonel
+O6,Army,Female,452,Colonel
+O6,Navy,Male,2644,Captain
+O6,Navy,Female,452,Captain
+O6,Marine Corps,Male,656,Colonel
+O6,Marine Corps,Female,54,Colonel
+O6,Air Force,Male,2663,Colonel
+O6,Air Force,Female,569,Colonel
+O6,Space Force,Male,206,Colonel
+O6,Space Force,Female,42,Colonel
+O7,Army,Male,100,Brigadier General
+O7,Army,Female,18,Brigadier General
+O7,Navy,Male,101,Rear Admiral (Lower)
+O7,Navy,Female,5,Rear Admiral (Lower)
+O7,Marine Corps,Male,36,Brigadier General
+O7,Marine Corps,Female,2,Brigadier General
+O7,Air Force,Male,99,Brigadier General
+O7,Air Force,Female,18,Brigadier General
+O7,Space Force,Male,11,Brigadier General
+O7,Space Force,Female,2,Brigadier General
+O8,Army,Male,80,Major General
+O8,Army,Female,8,Major General
+O8,Navy,Male,62,Rear Admiral (Upper)
+O8,Navy,Female,6,Rear Admiral (Upper)
+O8,Marine Corps,Male,28,Major General
+O8,Marine Corps,Female,2,Major General
+O8,Air Force,Male,63,Major General
+O8,Air Force,Female,6,Major General
+O8,Space Force,Male,10,Major General
+O8,Space Force,Female,0,Major General
+O9,Army,Male,46,Lieutenant General
+O9,Army,Female,5,Lieutenant General
+O9,Navy,Male,32,Vice Admiral
+O9,Navy,Female,2,Vice Admiral
+O9,Marine Corps,Male,17,Lieutenant General
+O9,Marine Corps,Female,1,Lieutenant General
+O9,Air Force,Male,30,Lieutenant General
+O9,Air Force,Female,7,Lieutenant General
+O9,Space Force,Male,4,Lieutenant General
+O9,Space Force,Female,1,Lieutenant General
+O10,Army,Male,11,General
+O10,Army,Female,0,General
+O10,Navy,Male,8,Admiral
+O10,Navy,Female,0,Admiral
+O10,Marine Corps,Male,3,General
+O10,Marine Corps,Female,0,General
+O10,Air Force,Male,11,General
+O10,Air Force,Female,0,General
+O10,Space Force,Male,3,General
+O10,Space Force,Female,0,General
